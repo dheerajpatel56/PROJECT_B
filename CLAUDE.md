@@ -19,6 +19,11 @@
 ## Frontend
 - Use installed skills/MCPs (e.g. frontend-design, ui-ux-pro-max, impeccable, design-taste-frontend, animatedwebs, magic/21st).
 
+## Shared memory (sync via git)
+- Shared memory = `CLAUDE.md` + `state.md` in repo (github.com/dheerajpatel56/PROJECT_B). Local Claude memory is per-machine; don't rely on it.
+- Session start: `git pull`, then read `state.md` (not whole codebase).
+- After each change: update `state.md`, commit, push so other users see it.
+
 ## State + notes
 - Every change: update `state.md`.
 - Each action: 2-3 line note (~20 tokens) in state.md log — what changed, where, why.

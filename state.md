@@ -1,7 +1,7 @@
 # OBE — State
 
 ## Status
-- Repo: origin = github.com/dheerajpatel56/NBa_OBE (empty remote). Local branch `main`, no commits yet.
+- Repo: origin = github.com/dheerajpatel56/PROJECT_B (SHA-1). Branch `main`. Others: `git pull` to sync.
 - Content: none yet.
 
 ## File map (1 line per file: purpose)
@@ -17,3 +17,4 @@
 - [2026-12-19] [dj] magic key rotated by user. git init (main) + origin NBa_OBE linked. Remote empty.
 - [2026-12-19] [dj] First commit b6575c4: CLAUDE.md, state.md, .gitignore (.claude-flow/). Not pushed.
 - [2026-12-19] [dj] Push failed: remote SHA-256, local SHA-1. User recreating GitHub repo as SHA-1, then push.
+- [2026-12-21] [dj] origin → PROJECT_B (SHA-1). NBa_OBE (SHA-256) dropped. CLAUDE.md: sync rule added. Pushed main.
