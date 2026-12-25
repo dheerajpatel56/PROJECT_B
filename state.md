@@ -23,3 +23,4 @@
 - [2026-12-21] [dj] origin → PROJECT_B (SHA-1). NBa_OBE (SHA-256) dropped. CLAUDE.md: sync rule added. Pushed main.
 - [2026-12-25] [gk] Analyzed SRS (NBA_CO_Attainment_SRS.md, not in repo). Compared 4 stacks + exam isolation options.
 - [2026-12-25] [gk] Approved stack option 3 (React+TS, FastAPI, Postgres). Recorded in Status.
+- [2026-12-25] [dj] Pulled gk work. Stack confirmed final. Design doc deferred. dj to add SRS to repo. Next: dj gives order → impl plan only.
