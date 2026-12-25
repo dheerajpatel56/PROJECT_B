@@ -2,7 +2,10 @@
 
 ## Status
 - Repo: origin = github.com/dheerajpatel56/PROJECT_B (SHA-1). Branch `main`. Others: `git pull` to sync.
-- Content: none yet.
+- Project: NBA OBE system (CO/PO/PSO attainment + gap analysis). Real institution rollout; IT has no stack mandate.
+- Stack (approved): React+TS (Tailwind, shadcn, ECharts) | FastAPI, SQLAlchemy 2, Alembic | Postgres | openpyxl/pandas, WeasyPrint | Docker+Nginx.
+- Plan: local login now, Keycloak-ready. Exam marks = own Postgres schema + DB role.
+- Content: no code yet. Next: design doc (docs/superpowers/specs/), then Phase 1 plan.
 
 ## File map (1 line per file: purpose)
 - CLAUDE.md — permanent rules for all sessions/users.
@@ -18,3 +21,5 @@
 - [2026-12-19] [dj] First commit b6575c4: CLAUDE.md, state.md, .gitignore (.claude-flow/). Not pushed.
 - [2026-12-19] [dj] Push failed: remote SHA-256, local SHA-1. User recreating GitHub repo as SHA-1, then push.
 - [2026-12-21] [dj] origin → PROJECT_B (SHA-1). NBa_OBE (SHA-256) dropped. CLAUDE.md: sync rule added. Pushed main.
+- [2026-12-25] [gk] Analyzed SRS (NBA_CO_Attainment_SRS.md, not in repo). Compared 4 stacks + exam isolation options.
+- [2026-12-25] [gk] Approved stack option 3 (React+TS, FastAPI, Postgres). Recorded in Status.
